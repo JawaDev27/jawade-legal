@@ -50,13 +50,25 @@
 
   <h2>6. Hak Anda</h2>
   <p>Anda dapat meminta akses, koreksi, atau penghapusan data Anda, serta mencabut izin akses
-  TikTok kapan saja melalui pengaturan akun TikTok. Untuk meminta penghapusan, hubungi
-  blueproject@gmail.com.</p>
+  TikTok kapan saja melalui pengaturan akun TikTok. Untuk meminta penghapusan, gunakan
+  <a href="https://github.com/JawaDev27/jawade-legal/issues/new?title=Permintaan%20Hak%20Data&amp;body=Halo%2C%20saya%20meminta%20akses%2Ckoreksi%2Catau%20penghapusan%20data%20pribadi%20saya.">kanal permintaan hak data</a>.</p>
 
   <h2>7. Keamanan</h2>
-  <p>Kami sengaja menyimpan token dalam file terendah-akses (hanya proses terpercaya yang
-  dapat membaca) dan mengurangi peluang kebocoran. Namun tidak ada metode pengiriman atau
-  penyimpanan yang 100% aman; Anda bertanggung jawab atas keamanan akun TikTok Anda.</p>
+  <p>
+    Token akses dan refresh OAuth yang dikelola server aplikasi disimpan di infrastruktur
+    server/back-end (bukan di file publik atau di klien browser), dengan kontrol akses
+    terbatas hanya untuk proses/peran yang diperlukan. Data ditransfer melalui koneksi
+    terenkripsi (HTTPS), dan token dihapus ketika tidak diperlukan atau ketika izin
+    dicabut. Kami membatasi akses berdasarkan kebutuhan.
+  </p>
+  <p>
+    Pemisahan penting: bila digunakan, file verifikasi domain TikTok (signature file) adalah
+    <strong>nonce publik</strong> yang dirancang untuk dapat dilihat publik; ia bukan
+    kredensial dan tidak menyimpan token akses OAuth. Karena itu, file tersebut tidak
+    diklaim tersimpan di "file terendah-akses" dan tidak memerlukan rotasi sebagai rahasia.
+    Tidak ada metode pengiriman atau penyimpanan yang 100% aman; Anda tetap bertanggung
+    jawab atas keamanan akun TikTok Anda.
+  </p>
 
   <h2>8. Pihak Ketiga & Kebijakan Mereka</h2>
   <p>Aplikasi ini memakai layanan pihak ketiga (TikTok, penyedia hosting). Pengumpulan dan
@@ -67,6 +79,11 @@
   ini dengan tanggal terakhir diperbarui.</p>
 
   <h2>10. Kontak</h2>
-  <p>Untuk pertanyaan atau permintaan data: blueproject@gmail.com</p>
+  <p>
+    Untuk pertanyaan atau permintaan data, gunakan
+    <a href="https://github.com/JawaDev27/jawade-legal/issues/new?title=Pertanyaan%20tentang%20JawaDev&amp;body=Halo%2C%20saya%20menghubungi%20karena%3A">kanal resmi JawaDev</a> atau
+    <a href="https://github.com/JawaDev27/jawade-legal/issues/new?title=Permintaan%20Hak%20Data&amp;body=Halo%2C%20saya%20meminta%20akses%2Ckoreksi%2Catau%20penghapusan%20data%20pribadi%20saya.">kanal permintaan hak data</a>.
+    Kanal ini dipantau oleh pengelola JawaDev. Jangan sertakan data pribadi sensitif dalam isu publik.
+  </p>
 </body>
 </html>
